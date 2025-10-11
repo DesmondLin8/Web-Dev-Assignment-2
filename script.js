@@ -45,7 +45,16 @@ function removeR() {
 
 // Remove a column
 function removeC() {
-    alert("Clicked Remove Col"); // Replace this line with your code.
+    if (table.rows.length === 0) return;
+
+    let cols = table.rows[0].cells.length;
+    if (cols === 0) return;
+
+
+    for (let row of table.rows) {
+        row.deleteCell(-1);
+    }
+    numCols--;
 }
 
 // Set global variable for selected color
