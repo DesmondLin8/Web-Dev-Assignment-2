@@ -22,7 +22,17 @@ function addR() {
 
 // Add a column
 function addC() {
-    alert("Clicked Add Col"); // Replace this line with your code.
+    if (table.rows.length === 0) {
+        addR(); 
+        return;
+    }
+
+
+    for (let row of table.rows) {
+        let cell = row.insertCell();
+        cell.onclick = colorCell;
+    }
+    numCols++;
 }
 
 // Remove a row
