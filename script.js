@@ -11,7 +11,7 @@ function addR() {
     numRows++;
 
     // If table is empty, assume 1 column
-    let cols = table.rows[0] ? table.row[0].cells.length : 1;
+    let cols = table.rows[0] ? table.rows[0].cells.length : 1;
     numCols = cols
 
     for (let i = 0; i < cols; i++) {
