@@ -81,7 +81,10 @@ function fillU(){
 
 // Fill all cells
 function fillAll(){
-    alert("Clicked Fill All"); // Replace this line with your code.
+    const cells = table.querySelectorAll("td");
+    for (let cell of cells) {
+        cell.style.backgroundColor = colorSelected;
+    }
 }
 
 // Clear all cells
