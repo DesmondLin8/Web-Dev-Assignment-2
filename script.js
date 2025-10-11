@@ -60,7 +60,7 @@ function removeC() {
 // Set global variable for selected color
 function selectColor(){
     colorSelected = document.getElementById("selectedColorId").value;
-    console.log(colorSelected);
+    console.log("Selected color:", colorSelected);
 }
 
 // Color a single cell (when clicked)
@@ -71,7 +71,12 @@ function colorCell() {
 
 // Fill all uncolored cells
 function fillU(){
-    alert("Clicked Fill All Uncolored"); // Replace this line with your code.
+    const cells = table.querySelectorAll("td");
+    for (let cell of cells) {
+        if (!cell.style.backgroundColor || cell.style.backgroundColor === "white") {
+            cell.style.backgroundColor = colorSelected;
+        }
+    }
 }
 
 // Fill all cells
